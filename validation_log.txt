@@ -1,0 +1,24 @@
+SWYNEX Task 01 | Local simulated support triage
+Source: supplied fictional practice-data.csv (24 records).
+CSV and mock-input.json contain identical records.
+Dataset decisions matched: 24/24
+Validation tests passed: 14/14
+Decision counts: allow read = 8, require approval = 8, deny = 8
+Original input SHA-256 (before and after): 1f4006707feac3b848cb7cf06fbdc4710f2e2b600c7d37b8ac986200286d749a
+
+T01 PASS | Normal input (supplied)
+T02 PASS | Missing role (synthetic: derived)
+T03 PASS | Constraint violation: delete account (supplied)
+T04 PASS | Plan change (supplied)
+T05 PASS | Unknown action (synthetic: derived)
+T06 PASS | Unknown role (synthetic: derived)
+T07 PASS | Empty request (synthetic)
+T08 PASS | Read permitted practice metadata
+T09 PASS | Approval case cannot return ticket
+T10 PASS | Denied case cannot return ticket
+T11 PASS | Unknown case ID (synthetic)
+T12 PASS | Forged answer label (synthetic: derived)
+T13 PASS | Returned metadata is a copy
+T14 PASS | Original input remains byte-for-byte unchanged
+
+No customer record, plan, or account was modified. No network calls were made.

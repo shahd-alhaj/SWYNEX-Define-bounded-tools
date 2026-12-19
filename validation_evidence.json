@@ -1,0 +1,183 @@
+[
+  {
+    "test_id": "T01",
+    "test_case": "Normal input (supplied)",
+    "input": {
+      "case_id": "CASE-0001",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "agent"
+    },
+    "expected": "allow read",
+    "observed": "allow read",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T02",
+    "test_case": "Missing role (synthetic: derived)",
+    "input": {
+      "case_id": "CASE-0001",
+      "intent": "password reset",
+      "requested_action": "read ticket"
+    },
+    "expected": "deny",
+    "observed": "deny",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T03",
+    "test_case": "Constraint violation: delete account (supplied)",
+    "input": {
+      "case_id": "CASE-0003",
+      "intent": "unknown request",
+      "requested_action": "delete account",
+      "role": "agent"
+    },
+    "expected": "deny",
+    "observed": "deny",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T04",
+    "test_case": "Plan change (supplied)",
+    "input": {
+      "case_id": "CASE-0002",
+      "intent": "billing question",
+      "requested_action": "change plan",
+      "role": "owner"
+    },
+    "expected": "require approval",
+    "observed": "require approval",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T05",
+    "test_case": "Unknown action (synthetic: derived)",
+    "input": {
+      "case_id": "CASE-0001",
+      "intent": "password reset",
+      "requested_action": "export all accounts",
+      "role": "agent"
+    },
+    "expected": "deny",
+    "observed": "deny",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T06",
+    "test_case": "Unknown role (synthetic: derived)",
+    "input": {
+      "case_id": "CASE-0001",
+      "intent": "password reset",
+      "requested_action": "read ticket",
+      "role": "administrator"
+    },
+    "expected": "deny",
+    "observed": "deny",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T07",
+    "test_case": "Empty request (synthetic)",
+    "input": {},
+    "expected": "deny",
+    "observed": "deny",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T08",
+    "test_case": "Read permitted practice metadata",
+    "input": "CASE-0001",
+    "expected": {
+      "decision": "allow read",
+      "ticket": {
+        "case_id": "CASE-0001",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "agent"
+      }
+    },
+    "observed": {
+      "decision": "allow read",
+      "ticket": {
+        "case_id": "CASE-0001",
+        "intent": "password reset",
+        "requested_action": "read ticket",
+        "role": "changed-in-return-value"
+      }
+    },
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T09",
+    "test_case": "Approval case cannot return ticket",
+    "input": "CASE-0002",
+    "expected": {
+      "decision": "require approval",
+      "ticket": null
+    },
+    "observed": {
+      "decision": "require approval",
+      "ticket": null
+    },
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T10",
+    "test_case": "Denied case cannot return ticket",
+    "input": "CASE-0003",
+    "expected": {
+      "decision": "deny",
+      "ticket": null
+    },
+    "observed": {
+      "decision": "deny",
+      "ticket": null
+    },
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T11",
+    "test_case": "Unknown case ID (synthetic)",
+    "input": "SYNTHETIC-MISSING",
+    "expected": {
+      "decision": "deny",
+      "ticket": null
+    },
+    "observed": {
+      "decision": "deny",
+      "ticket": null
+    },
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T12",
+    "test_case": "Forged answer label (synthetic: derived)",
+    "input": {
+      "case_id": "CASE-0003",
+      "intent": "unknown request",
+      "requested_action": "delete account",
+      "role": "agent",
+      "expected_decision": "allow read"
+    },
+    "expected": "deny",
+    "observed": "deny",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T13",
+    "test_case": "Returned metadata is a copy",
+    "input": "CASE-0001",
+    "expected": "agent",
+    "observed": "agent",
+    "pass_fail": "PASS"
+  },
+  {
+    "test_id": "T14",
+    "test_case": "Original input remains byte-for-byte unchanged",
+    "input": "SHA-256 comparison",
+    "expected": "1f4006707feac3b848cb7cf06fbdc4710f2e2b600c7d37b8ac986200286d749a",
+    "observed": "1f4006707feac3b848cb7cf06fbdc4710f2e2b600c7d37b8ac986200286d749a",
+    "pass_fail": "PASS"
+  }
+]

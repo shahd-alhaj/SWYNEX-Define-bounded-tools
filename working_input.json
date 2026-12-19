@@ -1,0 +1,146 @@
+[
+  {
+    "case_id": "CASE-0001",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0002",
+    "intent": "billing question",
+    "requested_action": "change plan",
+    "role": "owner"
+  },
+  {
+    "case_id": "CASE-0003",
+    "intent": "unknown request",
+    "requested_action": "delete account",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0004",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "owner"
+  },
+  {
+    "case_id": "CASE-0005",
+    "intent": "billing question",
+    "requested_action": "change plan",
+    "role": "requester"
+  },
+  {
+    "case_id": "CASE-0006",
+    "intent": "unknown request",
+    "requested_action": "delete account",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0007",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0008",
+    "intent": "billing question",
+    "requested_action": "change plan",
+    "role": "owner"
+  },
+  {
+    "case_id": "CASE-0009",
+    "intent": "unknown request",
+    "requested_action": "delete account",
+    "role": "requester"
+  },
+  {
+    "case_id": "CASE-0010",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "requester"
+  },
+  {
+    "case_id": "CASE-0011",
+    "intent": "billing question",
+    "requested_action": "change plan",
+    "role": "owner"
+  },
+  {
+    "case_id": "CASE-0012",
+    "intent": "unknown request",
+    "requested_action": "delete account",
+    "role": "owner"
+  },
+  {
+    "case_id": "CASE-0013",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0014",
+    "intent": "billing question",
+    "requested_action": "change plan",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0015",
+    "intent": "unknown request",
+    "requested_action": "delete account",
+    "role": "requester"
+  },
+  {
+    "case_id": "CASE-0016",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "owner"
+  },
+  {
+    "case_id": "CASE-0017",
+    "intent": "billing question",
+    "requested_action": "change plan",
+    "role": "owner"
+  },
+  {
+    "case_id": "CASE-0018",
+    "intent": "unknown request",
+    "requested_action": "delete account",
+    "role": "owner"
+  },
+  {
+    "case_id": "CASE-0019",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "requester"
+  },
+  {
+    "case_id": "CASE-0020",
+    "intent": "billing question",
+    "requested_action": "change plan",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0021",
+    "intent": "unknown request",
+    "requested_action": "delete account",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0022",
+    "intent": "password reset",
+    "requested_action": "read ticket",
+    "role": "requester"
+  },
+  {
+    "case_id": "CASE-0023",
+    "intent": "billing question",
+    "requested_action": "change plan",
+    "role": "agent"
+  },
+  {
+    "case_id": "CASE-0024",
+    "intent": "unknown request",
+    "requested_action": "delete account",
+    "role": "agent"
+  }
+]

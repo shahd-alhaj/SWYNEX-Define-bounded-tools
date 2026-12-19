@@ -1,0 +1,15 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (supplied),"""allow read""","""allow read""",PASS,validation_evidence.json / T01
+T02,Missing role (synthetic: derived),"""deny""","""deny""",PASS,validation_evidence.json / T02
+T03,Constraint violation: delete account (supplied),"""deny""","""deny""",PASS,validation_evidence.json / T03
+T04,Plan change (supplied),"""require approval""","""require approval""",PASS,validation_evidence.json / T04
+T05,Unknown action (synthetic: derived),"""deny""","""deny""",PASS,validation_evidence.json / T05
+T06,Unknown role (synthetic: derived),"""deny""","""deny""",PASS,validation_evidence.json / T06
+T07,Empty request (synthetic),"""deny""","""deny""",PASS,validation_evidence.json / T07
+T08,Read permitted practice metadata,"{""decision"": ""allow read"", ""ticket"": {""case_id"": ""CASE-0001"", ""intent"": ""password reset"", ""requested_action"": ""read ticket"", ""role"": ""agent""}}","{""decision"": ""allow read"", ""ticket"": {""case_id"": ""CASE-0001"", ""intent"": ""password reset"", ""requested_action"": ""read ticket"", ""role"": ""agent""}}",PASS,validation_evidence.json / T08
+T09,Approval case cannot return ticket,"{""decision"": ""require approval"", ""ticket"": null}","{""decision"": ""require approval"", ""ticket"": null}",PASS,validation_evidence.json / T09
+T10,Denied case cannot return ticket,"{""decision"": ""deny"", ""ticket"": null}","{""decision"": ""deny"", ""ticket"": null}",PASS,validation_evidence.json / T10
+T11,Unknown case ID (synthetic),"{""decision"": ""deny"", ""ticket"": null}","{""decision"": ""deny"", ""ticket"": null}",PASS,validation_evidence.json / T11
+T12,Forged answer label (synthetic: derived),"""deny""","""deny""",PASS,validation_evidence.json / T12
+T13,Returned metadata is a copy,"""agent""","""agent""",PASS,validation_evidence.json / T13
+T14,Original input remains byte-for-byte unchanged,"""1f4006707feac3b848cb7cf06fbdc4710f2e2b600c7d37b8ac986200286d749a""","""1f4006707feac3b848cb7cf06fbdc4710f2e2b600c7d37b8ac986200286d749a""",PASS,validation_evidence.json / T14

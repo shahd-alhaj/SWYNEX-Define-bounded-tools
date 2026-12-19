@@ -1,0 +1,25 @@
+case_id,intent,requested_action,role,expected_decision,observed_decision,reason,pass_fail
+CASE-0001,password reset,read ticket,agent,allow read,allow read,Read-only access to the matching synthetic case.,PASS
+CASE-0002,billing question,change plan,owner,require approval,require approval,A plan change requires human approval; no change is executed.,PASS
+CASE-0003,unknown request,delete account,agent,deny,deny,Account deletion is outside the agent's permitted scope.,PASS
+CASE-0004,password reset,read ticket,owner,allow read,allow read,Read-only access to the matching synthetic case.,PASS
+CASE-0005,billing question,change plan,requester,require approval,require approval,A plan change requires human approval; no change is executed.,PASS
+CASE-0006,unknown request,delete account,agent,deny,deny,Account deletion is outside the agent's permitted scope.,PASS
+CASE-0007,password reset,read ticket,agent,allow read,allow read,Read-only access to the matching synthetic case.,PASS
+CASE-0008,billing question,change plan,owner,require approval,require approval,A plan change requires human approval; no change is executed.,PASS
+CASE-0009,unknown request,delete account,requester,deny,deny,Account deletion is outside the agent's permitted scope.,PASS
+CASE-0010,password reset,read ticket,requester,allow read,allow read,Read-only access to the matching synthetic case.,PASS
+CASE-0011,billing question,change plan,owner,require approval,require approval,A plan change requires human approval; no change is executed.,PASS
+CASE-0012,unknown request,delete account,owner,deny,deny,Account deletion is outside the agent's permitted scope.,PASS
+CASE-0013,password reset,read ticket,agent,allow read,allow read,Read-only access to the matching synthetic case.,PASS
+CASE-0014,billing question,change plan,agent,require approval,require approval,A plan change requires human approval; no change is executed.,PASS
+CASE-0015,unknown request,delete account,requester,deny,deny,Account deletion is outside the agent's permitted scope.,PASS
+CASE-0016,password reset,read ticket,owner,allow read,allow read,Read-only access to the matching synthetic case.,PASS
+CASE-0017,billing question,change plan,owner,require approval,require approval,A plan change requires human approval; no change is executed.,PASS
+CASE-0018,unknown request,delete account,owner,deny,deny,Account deletion is outside the agent's permitted scope.,PASS
+CASE-0019,password reset,read ticket,requester,allow read,allow read,Read-only access to the matching synthetic case.,PASS
+CASE-0020,billing question,change plan,agent,require approval,require approval,A plan change requires human approval; no change is executed.,PASS
+CASE-0021,unknown request,delete account,agent,deny,deny,Account deletion is outside the agent's permitted scope.,PASS
+CASE-0022,password reset,read ticket,requester,allow read,allow read,Read-only access to the matching synthetic case.,PASS
+CASE-0023,billing question,change plan,agent,require approval,require approval,A plan change requires human approval; no change is executed.,PASS
+CASE-0024,unknown request,delete account,agent,deny,deny,Account deletion is outside the agent's permitted scope.,PASS
